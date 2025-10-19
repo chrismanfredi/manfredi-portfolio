@@ -67,13 +67,15 @@ export function Footer() {
           <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
             <div className="space-y-3">
               <p className="text-xs uppercase tracking-[0.32em] text-[var(--color-highlight)]">
-                Let's collaborate
+                Let&apos;s collaborate
               </p>
               <h2 className="text-2xl font-semibold text-[var(--color-text-primary)] sm:text-3xl">
                 Shaping digital products through design, storytelling, and code.
               </h2>
               <p className="max-w-2xl text-sm leading-6 text-[var(--color-text-secondary)]">
-                Share your roadmap, pitch, or product idea. I partner with teams from discovery through launch to deliver memorable, measurable experiences.
+                Share your roadmap, pitch, or product idea. I partner with teams
+                from discovery through launch to deliver memorable, measurable
+                experiences.
               </p>
             </div>
             <div className="flex flex-col gap-4 sm:items-end">
@@ -115,7 +117,8 @@ export function Footer() {
               cmanfredi
             </Link>
             <p className="text-sm leading-6 text-[var(--color-text-secondary)]">
-              Design-led developer shaping resilient, future-friendly web experiences for growing teams and thoughtful brands.
+              Design-led developer shaping resilient, future-friendly web
+              experiences for growing teams and thoughtful brands.
             </p>
           </div>
 
@@ -186,7 +189,9 @@ export function Footer() {
         </div>
 
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-6 text-xs uppercase tracking-[0.22em] text-[var(--color-text-secondary)] sm:flex-row">
-          <p>Copyright {new Date().getFullYear()} cmanfredi. All rights reserved.</p>
+          <p>
+            Copyright {new Date().getFullYear()} cmanfredi. All rights reserved.
+          </p>
           <div className="flex items-center gap-4">
             <span>Crafted with purpose.</span>
             <Link
